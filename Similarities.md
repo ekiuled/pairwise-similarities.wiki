@@ -1,5 +1,3 @@
-# Similarities
-
 [`Similarity`](https://github.com/ekiuled/pairwise-similarities/blob/master/similarities/similarity.py) — базовый класс всех алгоритмов. Конкретные алгоритмы переопределяют метод `similarity` в соответствии со своей логикой.
 
 * В конструктор класса можно передать параметры `segmentation` (True/False) и `normalization` (full/partial/None), по умолчанию сегментация и нормализация отключены. В сиамскую сеть и WMD эти параметры передавать нельзя, так как это не имеет смысла.
